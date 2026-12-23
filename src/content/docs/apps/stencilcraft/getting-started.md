@@ -7,12 +7,12 @@ sidebar:
 
 ## Install StencilCraft
 
-The quickest way to try StencilCraft is [ArtCraft Launcher](https://github.com/storytold/craft-launcher/releases/latest):
+The quickest way to install StencilCraft is [ArtCraft Launcher](https://github.com/storytold/craft-launcher/releases/latest):
 
-1. Open ArtCraft Launcher and enable **Developer Builds** if StencilCraft is not yet listed under stable releases.
+1. Open ArtCraft Launcher.
 2. Find **StencilCraft** and press **Install**.
 
-To download a nightly package by hand or build from source, see [Install and update](/apps/stencilcraft/install-update/).
+To download a standalone installer or package by hand, switch to nightly Developer Builds, or build from source, see [Install and update](/apps/stencilcraft/install-update/).
 
 ## Open the botanical stencil
 

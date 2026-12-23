@@ -17,11 +17,11 @@ If you are running on a headless machine or virtual machine without a GPU, you c
 
 ## An imported SVG looks incomplete
 
-StencilCraft handles common SVG paths, basic shapes, groups, transforms and styles. Some advanced SVG features are still in progress:
+StencilCraft handles common SVG paths, basic shapes, groups, transforms, local `<use>`/`<symbol>`, embedded CSS selectors, local `<clipPath>` geometry clips, and presentation styles. Some advanced SVG features are still in progress:
 
-- Complex CSS stylesheets and external `<use>` references
+- External `<use>` references and external stylesheets
 - Automatic `<text>`-to-outline conversion on import
-- Clipping paths, masks and SVG filters
+- Masks and SVG filters
 
 As a workaround, convert text to paths and flatten masks or filters in your vector editor (such as [VectorCraft](/apps/vectorcraft/overview/)) before importing the SVG into StencilCraft.
 

@@ -15,7 +15,7 @@ For SVG or DXF without selecting a cutter, use **Design only** in **Make**. The 
 
 ## Preview a cutter job
 
-If you have the [CLI](/apps/stencilcraft/install-update/#build-from-source) on your PATH, you can preview the machine commands without sending a job:
+If you have the [CLI](/apps/stencilcraft/install-update/#standalone-downloads) on your PATH, you can preview the machine commands without sending a job:
 
 ```sh
 stencilcraft-cli cut --in "my-stencil.stencilcraft"
@@ -37,28 +37,29 @@ Choose **Preview Kerf** in the desktop app to inspect the compensated geometry b
 
 When a design is wider or taller than your material sheet or cutting mat, StencilCraft can split it into numbered tiles:
 
-- Set the sheet dimensions (`W×H` in millimetres) and optional edge overlap.
+- Choose **File › Export › Tiled SVG Sheets…** in the desktop app to set custom sheet dimensions (or pick a preset such as `300 × 300 mm`, A4, Letter, or `12 × 12 in`), edge overlap, registration marks, and whether to tile the **Page** or **Artwork** bounds.
 - Enable **registration marks** to stamp corner alignment brackets and overlap guides onto each tile so pieces line up accurately during assembly.
-- Generate a single overview SVG of every tile before cutting with `stencilcraft-cli tile-preview`.
+- Generate a single overview SVG of every tile before cutting with `stencilcraft-cli tile-preview` (pass `--bounds artwork` to tile geometry extending past the page).
 
 ## Path editing and geometry tools
 
 StencilCraft's engine supports a full set of cut-preparation operations (available in the app, via `stencilcraft-cli run --command`, and through MCP):
 
 - **Pathfinder**: union, difference, subtract-all, intersect, exclude (XOR), divide, trim, merge, crop, outline and minus-back.
-- **Replicate and offset**: side, array, fill, mirror and rotate copies, plus contour offsets.
-- **Path operations**: break, join, close, average nodes, merge nodes, delete nodes, switch corner/smooth nodes and line/curve segments, simplify within a millimetre tolerance, and outline stroke.
-- **Compound paths and visibility**: make or release compound paths, lock shapes against edits, and hide shapes so they are excluded from exports and cuts.
-- **Image tracing and text**: trace placed raster images into cut contours, remove backgrounds, and add text or monograms converted to cuttable outlines.
+- **Replicate, offset and layout**: side, array, fill, mirror and rotate copies, contour offsets, **Split Into Grid**, and **Create Trim Marks**.
+- **Path operations**: break, join, average & join, close, add anchor points, reverse path direction, clean up stray points, average/merge/delete nodes, switch corner/smooth nodes and line/curve segments, simplify within a millimetre tolerance, and outline stroke.
+- **Compound paths, masks and visibility**: make or release compound paths and clipping masks, lock shapes against edits, and hide shapes so they are excluded from exports and cuts.
+- **Image tracing and text**: trace placed raster images into cut contours, remove backgrounds, add editable text or monograms, convert case or smart punctuation, find and replace across text objects, and check spelling with a custom dictionary.
 
 ## Export formats
 
-| Format | Notes                                                                                     |
-|--------|-------------------------------------------------------------------------------------------|
-| SVG    | Clean vector paths (also `.svgz`) for cutters, plotters and other vector editors          |
-| DXF    | DXF R14 output for CAD tools, CNC routers and laser controllers                           |
-| G-code | Configurable feed rate (mm/min), cut and engrave power (0–1000), passes, ramp and `M3`/`M4` |
-| PDF    | Printable layout and registration-mark sheets                                             |
+| Format | Notes |
+| --- | --- |
+| SVG / SVGZ | Clean vector paths for cutters, plotters and other vector editors (including selection-only and tiled exports) |
+| DXF | DXF R2000 ASCII output with per-operation layers for CAD tools, CNC routers and laser controllers |
+| G-code | Configurable feed rate (mm/min), cut and engrave power (0–1000), passes, ramp, fill/raster strategies and `M3`/`M4` |
+| PDF | Printable layout, cut/engrave paths, embedded placed raster images, and registration-mark sheets |
+| PNG / JPEG | Configurable DPI raster previews with embedded DPI metadata preserved on reimport |
 
 ## Use it with an AI assistant
 
