@@ -7,8 +7,8 @@ sidebar:
 
 StencilCraft is a desktop studio for preparing vinyl, stencil and laser cut jobs. You import or draw vector shapes, preview kerf compensation, tile designs that are larger than your cutting bed, inspect a live dry-run in the **Make** view, and export clean SVG, DXF or G-code files. It runs offline with no account or cloud dependency on Windows, macOS, Linux and FreeBSD. It is free and open source (MIT or Apache-2.0), and made by the ArtCraft team.
 
-:::caution[Early release]
-StencilCraft's first stable release (`v0.1.0`) is available through ArtCraft Launcher and [GitHub Releases](https://github.com/storytold/stencilcraft/releases), alongside nightly Developer Builds. It is still in active development — keep backups of your projects and report bugs on [GitHub](https://github.com/storytold/stencilcraft/issues) or [Discord](https://discord.gg/artcraft).
+:::note[Early release]
+StencilCraft's first stable release (`v0.1.0`) is available through ArtCraft Launcher, [getartcraft.com/apps/stencilcraft](https://getartcraft.com/apps/stencilcraft), and [GitHub Releases](https://github.com/storytold/stencilcraft/releases), alongside nightly Developer Builds. It is still in active development — keep backups of your projects and report bugs on [GitHub](https://github.com/storytold/stencilcraft/issues) or [Discord](https://discord.gg/artcraft).
 :::
 
 ![Three flowers and six diamonds in the dark StencilCraft workspace. The right dock shows Geometry, Operations and Transform.](/assets/uploads/stencilcraft/hero.webp)
@@ -20,7 +20,7 @@ StencilCraft's first stable release (`v0.1.0`) is available through ArtCraft Lau
 - **Design → Make workflow**: lay out and edit shapes on the canvas, then switch to **Make** to review cut operations and run a live machine dry-run before cutting.
 - **Kerf compensation**: offset closed contours for blade or beam width with miter, round or bevel joins, and preview the compensated path directly on the canvas.
 - **Sheet tiling**: split oversized designs across multiple sheets with configurable sheet size, overlap, **Page** or **Artwork** bounds, and corner registration marks, or render a single labelled tiling preview page.
-- **Vector editing and layout**: Pathfinder boolean operations, offsets, compound paths, clipping masks, path simplification, stroke outlining, split into grid, trim marks, replicate (side, array, fill, mirror and rotate copies), editable text with Find & Replace, spell check and monograms, and raster image tracing.
+- **Vector editing and layout**: boolean path operations, offsets, compound paths, clipping masks, path simplification, stroke outlining, split into grid, trim marks, replicate (side, array, fill, mirror and rotate copies), editable text with Find & Replace, spell check and monograms, and raster image tracing.
 - **Headless CLI and AI automation**: `stencilcraft-cli` runs batch exports, tiling, dry-runs and an MCP server, either headlessly or bridged to the open desktop window.
 
 ## Your files
@@ -42,4 +42,4 @@ It imports SVG, SVGZ, DXF, PDF, EPS, AI and raster images (PNG, JPEG, BMP, GIF, 
 - [Workflows](/apps/stencilcraft/workflows/): kerf compensation, tiling, path tools, exports, the CLI and AI assistants.
 - [Troubleshooting](/apps/stencilcraft/troubleshooting/): fix common problems and check current limitations.
 
-[StencilCraft on GitHub](https://github.com/storytold/stencilcraft)
+[StencilCraft on GitHub](https://github.com/storytold/stencilcraft) · [Product page](https://getartcraft.com/apps/stencilcraft)

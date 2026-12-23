@@ -9,11 +9,11 @@ sidebar:
 
 [ArtCraft Launcher](https://github.com/storytold/craft-launcher) installs, updates and opens every app in the Craft App Suite, including StencilCraft. It picks the right package for your operating system and processor and notifies you when a new release is ready.
 
-Download it from its [latest release](https://github.com/storytold/craft-launcher/releases/latest), find **StencilCraft**, and press **Install**. Stable releases (`v0.1.0` and newer) are installed by default; you can also switch to **Developer Builds** (nightlies) if you want the latest changes from `main`.
+Download ArtCraft Launcher from [getartcraft.com/apps/stencilcraft](https://getartcraft.com/apps/stencilcraft) or its [latest release](https://github.com/storytold/craft-launcher/releases/latest), find **StencilCraft**, and press **Install**. Stable releases (`v0.1.0` and newer) are installed by default; you can also switch to **Developer Builds** (nightlies) if you want the latest changes from `main`.
 
 ## Standalone downloads
 
-Signed pre-built packages are published on [GitHub Releases](https://github.com/storytold/stencilcraft/releases). In the file names below, `<ver>` is the release version (for example, `0.1.0`).
+Signed pre-built packages are available from [getartcraft.com/apps/stencilcraft](https://getartcraft.com/apps/stencilcraft) (with automatic OS and architecture detection) and on [GitHub Releases](https://github.com/storytold/stencilcraft/releases). In the file names below, `<ver>` is the release version (for example, `0.1.0`).
 
 ### Windows
 
@@ -43,6 +43,8 @@ For the headless command-line tool and MCP server on macOS, download `stencilcra
 | Tarball | `stencilcraft-<ver>-linux-x86_64.tar.gz` | Extract and run |
 
 ARM64 (`aarch64`) packages are published in all formats above, and RISC-V (`riscv64`) builds are published as `.deb`, `.rpm`, and `.tar.gz`.
+
+You can also install and update StencilCraft through the signed [ArtCraft Linux repositories](https://getartcraft.com/linux) (APT for Debian/Ubuntu, RPM for Fedora/RHEL/openSUSE, Pacman for Arch Linux, and Flatpak OCI). If you installed the Flatpak, run the command-line tool with `flatpak run --command=stencilcraft-cli ai.storyteller.stencilcraft`.
 
 ### FreeBSD
 
@@ -94,7 +96,7 @@ Use the same installation method when updating. Your preferences and `.stencilcr
 - **Windows installer**: run the newer `.msi` to upgrade in place.
 - **Windows portable & tarballs**: download the newer archive and replace the old folder.
 - **macOS**: drag the updated **StencilCraft** app from the new `.dmg` into **Applications** and replace the previous copy.
-- **Linux packages**: install the newer `.deb`, `.rpm`, `.pkg.tar.zst`, or `.flatpak` package over the existing one, or replace the `.AppImage`.
+- **Linux packages**: upgrade through your configured [ArtCraft Linux repository](https://getartcraft.com/linux) (`apt upgrade`, `dnf upgrade`, `pacman -Syu`, or `flatpak update`), install the newer package over the existing one, or replace the `.AppImage`.
 - **FreeBSD**: run `pkg upgrade` (with the ArtCraft repository configured) or install the newer `.pkg`.
 - **Source build**: run `git pull --ff-only` on a clean `main` branch (or check out the new release tag), then repeat the Cargo build above.
 

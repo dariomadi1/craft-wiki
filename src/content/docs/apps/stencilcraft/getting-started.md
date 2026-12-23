@@ -7,7 +7,7 @@ sidebar:
 
 ## Install StencilCraft
 
-The quickest way to install StencilCraft is [ArtCraft Launcher](https://github.com/storytold/craft-launcher/releases/latest):
+The quickest way to install StencilCraft is [ArtCraft Launcher](https://getartcraft.com/apps/stencilcraft):
 
 1. Open ArtCraft Launcher.
 2. Find **StencilCraft** and press **Install**.
@@ -32,5 +32,5 @@ Use **File › Save As** if you want to keep an editable copy of your project. T
 
 ## Next steps
 
-- [Workflows](/apps/stencilcraft/workflows/): sheet tiling, Pathfinder, replicate, G-code profiles and connecting an AI assistant.
+- [Workflows](/apps/stencilcraft/workflows/): sheet tiling, boolean path operations, replicate, G-code profiles and connecting an AI assistant.
 - [Troubleshooting](/apps/stencilcraft/troubleshooting/): common issues and current development limitations.

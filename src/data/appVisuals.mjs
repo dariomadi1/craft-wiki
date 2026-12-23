@@ -13,7 +13,7 @@ export const appVisuals = {
   figcraft: { name: 'FigCraft', type: 'INTERFACE DESIGN', caption: 'Interface design', hero: 'hero.webp', color: '#02da96', inkLight: '#017a54', inkDark: '#3fe6ae' },
   texturecraft: { name: 'TextureCraft', type: 'TEXTURE PAINTING', caption: '3D texture painting', hero: 'workspace.webp', color: '#c2672b', inkLight: '#9c4a15', inkDark: '#e58a4e' },
   materialcraft: { name: 'MaterialCraft', type: 'PROCEDURAL MATERIALS', caption: 'Procedural materials', hero: 'workspace.webp', color: '#178a9c', inkLight: '#0e6674', inkDark: '#4fc4d6' },
-  stencilcraft: { name: 'StencilCraft', type: 'CUT PREPARATION', caption: 'Vinyl, stencil & laser cut studio', hero: 'hero.webp', color: '#702387', inkLight: '#5c1870', inkDark: '#cf98e0' },
+  stencilcraft: { name: 'StencilCraft', type: 'CUT PREPARATION', caption: 'Vinyl, stencil & laser cut studio', hero: 'hero.webp', color: '#a84ec7', inkLight: '#6e2285', inkDark: '#d89ef0' },
   fontcraft: { name: 'FontCraft', type: 'FONT MANAGER', caption: 'Organize, preview & activate fonts', icon: 'png', color: '#d5af72', inkLight: '#785218', inkDark: '#e4bf84' },
   wordcraft: { name: 'WordCraft', type: 'WORD PROCESSING', caption: 'Word processing', hero: 'hero.webp', color: '#4c6ef5', inkLight: '#253e99', inkDark: '#8da2fb' },
   soundcraft: { name: 'SoundCraft', type: 'DIGITAL AUDIO', caption: 'Digital audio workstation', hero: 'mix.webp', color: '#14a9c4', inkLight: '#0b6f82', inkDark: '#52d1ea' },

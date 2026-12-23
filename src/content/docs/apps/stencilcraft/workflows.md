@@ -45,7 +45,7 @@ When a design is wider or taller than your material sheet or cutting mat, Stenci
 
 StencilCraft's engine supports a full set of cut-preparation operations (available in the app, via `stencilcraft-cli run --command`, and through MCP):
 
-- **Pathfinder**: union, difference, subtract-all, intersect, exclude (XOR), divide, trim, merge, crop, outline and minus-back.
+- **Boolean path operations**: union, difference, subtract-all, intersect, exclude (XOR), divide, trim, merge, crop, outline and minus-back.
 - **Replicate, offset and layout**: side, array, fill, mirror and rotate copies, contour offsets, **Split Into Grid**, and **Create Trim Marks**.
 - **Path operations**: break, join, average & join, close, add anchor points, reverse path direction, clean up stray points, average/merge/delete nodes, switch corner/smooth nodes and line/curve segments, simplify within a millimetre tolerance, and outline stroke.
 - **Compound paths, masks and visibility**: make or release compound paths and clipping masks, lock shapes against edits, and hide shapes so they are excluded from exports and cuts.
